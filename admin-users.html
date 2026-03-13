@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Users - Admin Panel</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin-body">
+    <!-- Background Animated Orbs -->
+    <div class="orb-1"></div>
+    <div class="orb-2"></div>
+
+    <div class="admin-layout">
+        <!-- Dashboard Navigation -->
+        <nav class="admin-nav">
+            <div class="brand">
+                <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#3b82f6" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="25" y="25" width="50" height="50" rx="16" fill="url(#logoGradient)" transform="rotate(25 50 50)"/>
+                    <rect x="35" y="35" width="25" height="25" rx="8" fill="#ffffff" transform="rotate(-15 47 47)"/>
+                    <circle cx="50" cy="50" r="18" fill="none" stroke="url(#logoGradient)" stroke-width="4" />
+                </svg>
+                <h1>Admin Panel</h1>
+            </div>
+            <div class="nav-links">
+                <a href="admin-dashboard.html">Home</a>
+                <a href="admin-users.html" class="active">Manage Users</a>
+                <a href="admin-shops.html">Manage Shops</a>
+                <a href="login.html" class="logout">Log out</a>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="admin-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                <h2 style="margin-bottom: 0;">Manage Users</h2>
+                <button class="btn-primary" style="padding: 10px 20px; font-size: 14px; margin-top: 0;">+ Add New User</button>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>User Name</th>
+                            <th>Email Address</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#U-1001</td>
+                            <td>
+                                <strong>John Doe</strong>
+                                <span class="user-meta">Joined Oct 2023</span>
+                            </td>
+                            <td>john.doe@example.com</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="action-btn">Update</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#U-1002</td>
+                            <td>
+                                <strong>Sarah Jenkins</strong>
+                                <span class="user-meta">Joined Nov 2023</span>
+                            </td>
+                            <td>sarah.j@example.com</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="action-btn">Update</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#U-1003</td>
+                            <td>
+                                <strong>Michael Ross</strong>
+                                <span class="user-meta">Joined Jan 2024</span>
+                            </td>
+                            <td>mike.ross@example.com</td>
+                            <td><span class="status-badge status-pending">Inactive</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="action-btn">Update</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

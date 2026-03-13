@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Shops - Admin Panel</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/admin.css">
+</head>
+<body class="admin-body">
+    <!-- Background Animated Orbs -->
+    <div class="orb-1"></div>
+    <div class="orb-2"></div>
+
+    <div class="admin-layout">
+        <!-- Dashboard Navigation -->
+        <nav class="admin-nav">
+            <div class="brand">
+                <svg width="32" height="32" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#3b82f6" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="25" y="25" width="50" height="50" rx="16" fill="url(#logoGradient)" transform="rotate(25 50 50)"/>
+                    <rect x="35" y="35" width="25" height="25" rx="8" fill="#ffffff" transform="rotate(-15 47 47)"/>
+                    <circle cx="50" cy="50" r="18" fill="none" stroke="url(#logoGradient)" stroke-width="4" />
+                </svg>
+                <h1>Admin Panel</h1>
+            </div>
+            <div class="nav-links">
+                <a href="admin-dashboard.html">Home</a>
+                <a href="admin-users.html">Manage Users</a>
+                <a href="admin-shops.html" class="active">Manage Shops</a>
+                <a href="login.html" class="logout">Log out</a>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="admin-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+                <h2 style="margin-bottom: 0;">Manage Shops / Partners</h2>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Shop Name</th>
+                            <th>Owner</th>
+                            <th>Total Sales / Rev.</th>
+                            <th>Sub. Date</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <strong>Tech Haven</strong>
+                                <span class="user-meta">ID: SHP-802</span>
+                            </td>
+                            <td>Alex Turner<br><span style="font-size:12px;color:var(--text-secondary);">Tax ID: 44-555</span></td>
+                            <td>$45,200.00</td>
+                            <td>01/01/2023 - 01/01/2025</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="action-btn">Update</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Vogue Apparel</strong>
+                                <span class="user-meta">ID: SHP-803</span>
+                            </td>
+                            <td>Jessica Alba<br><span style="font-size:12px;color:var(--text-secondary);">Tax ID: 44-982</span></td>
+                            <td>$12,850.50</td>
+                            <td>15/06/2023 - 15/06/2024</td>
+                            <td><span class="status-badge status-active">Active</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="action-btn">Update</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <strong>Gizmo World</strong>
+                                <span class="user-meta">ID: SHP-804</span>
+                            </td>
+                            <td>Rob Jenkins<br><span style="font-size:12px;color:var(--text-secondary);">Tax ID: 33-112</span></td>
+                            <td>$940.00</td>
+                            <td>12/12/2023 - Expired</td>
+                            <td><span class="status-badge status-pending">Suspended</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="action-btn">Update</button>
+                                    <button class="action-btn delete">Delete</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
